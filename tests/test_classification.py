@@ -748,6 +748,7 @@ if is_python_311:
 else:
     sre_deprecation_pytestmark = pytest.mark.filterwarnings("default")
 
+
 @sre_deprecation_pytestmark  # Allow sre_constants deprecation warning for Python 3.11
 @pytest.mark.filterwarnings("error")  # All other warnings are treated as errors
 def test_sklearn_gridsearchcv():
