@@ -30,7 +30,9 @@ class RepresentationStrategy(ABC):
     @property
     def issues_identified(self) -> str:
         return (
-            self.data_issues.issue_summary["num_issues"].sum() if self.checks_run else "Not checked"
+            str(self.data_issues.issue_summary["num_issues"].sum())
+            if self.checks_run
+            else "Not checked"
         )
 
     def show_task(self, task: "Task") -> str:
