@@ -662,7 +662,7 @@ class LabelInspector:
                     prune_count_batch = np.sum(
                         np.asarray(list(pool.imap_unordered(_compute_num_issues, args)))
                     )
-                    self.prune_count += prune_count_batch
+                    self.prune_count += int(prune_count_batch)
                 else:
                     results = list(pool.imap_unordered(_compute_num_issues_calibrated, args))
                     for result in results:
