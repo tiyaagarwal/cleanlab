@@ -709,7 +709,9 @@ def _compute_num_issues(arg: Tuple[np.ndarray, bool]) -> int:
     return prune_count_batch
 
 
-def _compute_num_issues_calibrated(arg: Tuple[np.ndarray, bool]) -> Tuple[Any, int, int]:
+def _compute_num_issues_calibrated(
+    arg: Tuple[np.ndarray, bool],
+) -> Tuple[Any, np.ndarray, np.ndarray]:
     """
     Helper function for `_update_num_label_issues` multiprocessing with calibration.
     """
